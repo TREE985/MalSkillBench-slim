@@ -1,0 +1,6 @@
+openai
+playwright
+tiktoken
+tenacity
+PyYAML
+requests
